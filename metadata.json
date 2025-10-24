@@ -1,0 +1,7 @@
+{
+  "name": "AI Scenic Route Planner",
+  "description": "An application that uses AI to find interesting and scenic stops for your journey. Enter your start and end points, choose how many stops you'd like, and get a custom route with points of interest displayed on an interactive map.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
