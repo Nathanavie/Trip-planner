@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# AI Scenic Route Planner
 
-# Run and deploy your AI Studio app
+A trip planning app that uses Google Gemini to find interesting and scenic stops along a journey. Enter your start and end points, choose how many stops you want, and it generates a custom route with points of interest plotted on an interactive Leaflet map. Includes autocomplete for locations and a share option for the finished route.
 
-This contains everything you need to run your app locally.
+Built with Google AI Studio.
 
-View your app in AI Studio: https://ai.studio/apps/drive/17sFX9XV90ACs1BjVg6H2dhx1uL9EnAK8
+## Stack
 
-## Run Locally
+- React 19 with TypeScript, Vite
+- Google Gemini via @google/genai for stop suggestions and routing
+- Leaflet and react-leaflet for the map
 
-**Prerequisites:**  Node.js
+## Running locally
 
+Prerequisites: Node.js and a Gemini API key.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+```
+
+Set `GEMINI_API_KEY` in `.env.local`, then:
+
+```bash
+npm run dev
+```
